@@ -1,0 +1,336 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторные работы по деревьям поиска: Структура DBNode</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторные работы по деревьям поиска
+   </div>
+   <div id="projectbrief">ИСДП, СДП, АВЛ и B-деревья</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('struct_d_b_node.html','','struct_d_b_node-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Структура DBNode</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Узел 2-3 дерева (ДБД).  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="db__node_8h_source.html">db_node.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:aa33b515ad918bf77a3528f6e556beb76" id="r_aa33b515ad918bf77a3528f6e556beb76"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa33b515ad918bf77a3528f6e556beb76">DBNode</a> (bool leaf=true)</td></tr>
+<tr class="memdesc:aa33b515ad918bf77a3528f6e556beb76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор узла  <br /></td></tr>
+<tr class="memitem:aa0325b1666765549fe4bc9f43708512a" id="r_aa0325b1666765549fe4bc9f43708512a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0325b1666765549fe4bc9f43708512a">hasTwoKeys</a> () const</td></tr>
+<tr class="memdesc:aa0325b1666765549fe4bc9f43708512a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, есть ли два ключа  <br /></td></tr>
+<tr class="memitem:a19404b81cff14512fb8b24712c7897b6" id="r_a19404b81cff14512fb8b24712c7897b6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19404b81cff14512fb8b24712c7897b6">isFull</a> () const</td></tr>
+<tr class="memdesc:a19404b81cff14512fb8b24712c7897b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, полон ли узел  <br /></td></tr>
+<tr class="memitem:a46975fe291ae54ac91acfea472c6cffe" id="r_a46975fe291ae54ac91acfea472c6cffe"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46975fe291ae54ac91acfea472c6cffe">addKey</a> (int key)</td></tr>
+<tr class="memdesc:a46975fe291ae54ac91acfea472c6cffe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавляет ключ в узел  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:a4110818f67c21af46ea36327c08355f2" id="r_a4110818f67c21af46ea36327c08355f2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4110818f67c21af46ea36327c08355f2">keys</a> [3]</td></tr>
+<tr class="memdesc:a4110818f67c21af46ea36327c08355f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ключи (keys[0], keys[1] - актуальные, keys[2] - буфер при split).  <br /></td></tr>
+<tr class="memitem:ad1dd8e5ded0419d1bee046969d20093c" id="r_ad1dd8e5ded0419d1bee046969d20093c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_d_b_node.html">DBNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1dd8e5ded0419d1bee046969d20093c">children</a> [4]</td></tr>
+<tr class="memdesc:ad1dd8e5ded0419d1bee046969d20093c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Дочерние узлы  <br /></td></tr>
+<tr class="memitem:ac902cc63d0f1f95e93088a5712ee3c70" id="r_ac902cc63d0f1f95e93088a5712ee3c70"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac902cc63d0f1f95e93088a5712ee3c70">keyCount</a></td></tr>
+<tr class="memdesc:ac902cc63d0f1f95e93088a5712ee3c70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество ключей (1 или 2).  <br /></td></tr>
+<tr class="memitem:a236a7447f835b88a08ac26e2c8048d09" id="r_a236a7447f835b88a08ac26e2c8048d09"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a236a7447f835b88a08ac26e2c8048d09">isLeaf</a></td></tr>
+<tr class="memdesc:a236a7447f835b88a08ac26e2c8048d09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Флаг листа  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Узел 2-3 дерева (ДБД). </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="aa33b515ad918bf77a3528f6e556beb76" name="aa33b515ad918bf77a3528f6e556beb76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa33b515ad918bf77a3528f6e556beb76">&#9670;&#160;</a></span>DBNode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">DBNode::DBNode </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>leaf</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конструктор узла </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">leaf</td><td>Флаг, является ли узел листом (по умолчанию true) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a46975fe291ae54ac91acfea472c6cffe" name="a46975fe291ae54ac91acfea472c6cffe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46975fe291ae54ac91acfea472c6cffe">&#9670;&#160;</a></span>addKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DBNode::addKey </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>key</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Добавляет ключ в узел </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Ключ для добавления </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если произошло переполнение (3 ключа) </dd></dl>
+
+</div>
+</div>
+<a id="aa0325b1666765549fe4bc9f43708512a" name="aa0325b1666765549fe4bc9f43708512a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0325b1666765549fe4bc9f43708512a">&#9670;&#160;</a></span>hasTwoKeys()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DBNode::hasTwoKeys </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет, есть ли два ключа </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true если узел содержит 2 ключа </dd></dl>
+
+</div>
+</div>
+<a id="a19404b81cff14512fb8b24712c7897b6" name="a19404b81cff14512fb8b24712c7897b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19404b81cff14512fb8b24712c7897b6">&#9670;&#160;</a></span>isFull()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DBNode::isFull </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет, полон ли узел </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true если узел содержит 2 ключа </dd></dl>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="ad1dd8e5ded0419d1bee046969d20093c" name="ad1dd8e5ded0419d1bee046969d20093c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1dd8e5ded0419d1bee046969d20093c">&#9670;&#160;</a></span>children</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_d_b_node.html">DBNode</a>* DBNode::children[4]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Дочерние узлы </p>
+
+</div>
+</div>
+<a id="a236a7447f835b88a08ac26e2c8048d09" name="a236a7447f835b88a08ac26e2c8048d09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a236a7447f835b88a08ac26e2c8048d09">&#9670;&#160;</a></span>isLeaf</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DBNode::isLeaf</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Флаг листа </p>
+
+</div>
+</div>
+<a id="ac902cc63d0f1f95e93088a5712ee3c70" name="ac902cc63d0f1f95e93088a5712ee3c70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac902cc63d0f1f95e93088a5712ee3c70">&#9670;&#160;</a></span>keyCount</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int DBNode::keyCount</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Количество ключей (1 или 2). </p>
+
+</div>
+</div>
+<a id="a4110818f67c21af46ea36327c08355f2" name="a4110818f67c21af46ea36327c08355f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4110818f67c21af46ea36327c08355f2">&#9670;&#160;</a></span>keys</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int DBNode::keys[3]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ключи (keys[0], keys[1] - актуальные, keys[2] - буфер при split). </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li><a class="el" href="db__node_8h_source.html">db_node.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="struct_d_b_node.html">DBNode</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

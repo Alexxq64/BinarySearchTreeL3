@@ -1,0 +1,13 @@
+﻿  main.cpp
+  data_generator.cpp
+  output_utils.cpp
+  testing.cpp
+C:\MyHobby\251202_LW_C_Trees\BST\BSTL3\BinarySearchTree\testing.cpp(56,24): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  tests.cpp
+  theory_calculations.cpp
+  tree_builders.cpp
+  tree_properties.cpp
+  Создание кода...
+  BinarySearchTree.vcxproj -> C:\MyHobby\251202_LW_C_Trees\BST\BSTL3\x64\Debug\BinarySearchTree.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.

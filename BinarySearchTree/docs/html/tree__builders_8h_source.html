@@ -1,0 +1,181 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторные работы по деревьям поиска: Исходный файл tree_builders.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторные работы по деревьям поиска
+   </div>
+   <div id="projectbrief">ИСДП, СДП, АВЛ и B-деревья</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('tree__builders_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">tree_builders.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="tree__builders_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#ifndef TREE_BUILDERS_H</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#define TREE_BUILDERS_H</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &quot;<a class="code" href="tree__node_8h.html">tree_node.h</a>&quot;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &quot;<a class="code" href="db__node_8h.html">db_node.h</a>&quot;</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="foldopen" id="foldopen00032" data-start="{" data-end="};">
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_tree_builders.html">   32</a></span><span class="keyword">class </span><a class="code hl_class" href="class_tree_builders.html">TreeBuilders</a> {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="comment">// ================== АВЛ-дерево ==================</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* <a class="code hl_function" href="class_tree_builders.html#aa47471abaa93819a7b6c0e9e13f70d21">buildAVLTree</a>(<span class="keyword">const</span> std::vector&lt;int&gt;&amp; data);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* <a class="code hl_function" href="class_tree_builders.html#af84c859eb194aee82e7a868074751144">insertAVL</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* node, <span class="keywordtype">int</span> key);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* <a class="code hl_function" href="class_tree_builders.html#a09c24c1bd86c00c9b5c2c6ef342aa22e">rotateLeft</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* x);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* <a class="code hl_function" href="class_tree_builders.html#ade8f432ef888b4d4e4427a2dac05b26a">rotateRight</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* y);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_builders.html#a9158b04fad5c79abded9e394ba7d1365">getHeight</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* node);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_builders.html#a29d7f2173807f2b4cb73adebeff0c9aa">getBalance</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* node);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="comment">// ================== ДБД (2-3 дерево) ==================</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* <a class="code hl_function" href="class_tree_builders.html#ad3a06c07ed7d04ce72e6992e0c155453">buildDBTree</a>(<span class="keyword">const</span> std::vector&lt;int&gt;&amp; data);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* <a class="code hl_function" href="class_tree_builders.html#a5749c9944f1fcf93b6f2da74d69ee467">insertDBNode</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* root, <span class="keywordtype">int</span> key);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_tree_builders.html#a458c9e60f59c80a42e79d600156fcb19">inOrderTraversalDB</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* node, std::vector&lt;int&gt;&amp; result);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_tree_builders.html#a7438868e352b1f685412657a53fddf19">deleteDBTree</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* root);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span> </div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    <span class="comment">// ================== Общие функции ==================</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_tree_builders.html#ada5dbe5295b1f0902ffd7d01732a0425">deleteTree</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* root);</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_tree_builders.html#a54ecd46f86743b472187f2bb8f11fba9">isBinarySearchTree</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* root);</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span> </div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <span class="comment">// ================== Вспомогательные функции для ДБД ==================</span></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* <a class="code hl_function" href="class_tree_builders.html#a73f871141bc4e6141b2eaece92a7222c">insertRecursive</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* node, <span class="keywordtype">int</span> key, <span class="keywordtype">int</span>&amp; promotedKey,</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>        <a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>*&amp; newChild, <span class="keywordtype">bool</span>&amp; wasSplit);</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span> </div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <span class="comment">// ================== Вспомогательные функции для АВЛ ==================</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span></div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_tree_builders.html#ae5af001988f35d1a88a7ac17fc0342ca">isBSTRecursive</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* node, <span class="keywordtype">int</span> minValue, <span class="keywordtype">int</span> maxValue);</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>};</div>
+</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span> </div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span><span class="preprocessor">#endif </span><span class="comment">// TREE_BUILDERS_H</span></div>
+<div class="ttc" id="aclass_tree_builders_html"><div class="ttname"><a href="class_tree_builders.html">TreeBuilders</a></div><div class="ttdoc">Класс для построения различных типов деревьев поиска</div><div class="ttdef"><b>Определения</b> tree_builders.h:32</div></div>
+<div class="ttc" id="aclass_tree_builders_html_a09c24c1bd86c00c9b5c2c6ef342aa22e"><div class="ttname"><a href="class_tree_builders.html#a09c24c1bd86c00c9b5c2c6ef342aa22e">TreeBuilders::rotateLeft</a></div><div class="ttdeci">static TreeNode * rotateLeft(TreeNode *x)</div><div class="ttdoc">Левый поворот (RR-поворот) для балансировки АВЛ-дерева</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:421</div></div>
+<div class="ttc" id="aclass_tree_builders_html_a29d7f2173807f2b4cb73adebeff0c9aa"><div class="ttname"><a href="class_tree_builders.html#a29d7f2173807f2b4cb73adebeff0c9aa">TreeBuilders::getBalance</a></div><div class="ttdeci">static int getBalance(TreeNode *node)</div><div class="ttdoc">Вычисление баланс-фактора узла АВЛ-дерева</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:401</div></div>
+<div class="ttc" id="aclass_tree_builders_html_a458c9e60f59c80a42e79d600156fcb19"><div class="ttname"><a href="class_tree_builders.html#a458c9e60f59c80a42e79d600156fcb19">TreeBuilders::inOrderTraversalDB</a></div><div class="ttdeci">static void inOrderTraversalDB(DBNode *node, std::vector&lt; int &gt; &amp;result)</div><div class="ttdoc">In-order обход ДБД</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:274</div></div>
+<div class="ttc" id="aclass_tree_builders_html_a54ecd46f86743b472187f2bb8f11fba9"><div class="ttname"><a href="class_tree_builders.html#a54ecd46f86743b472187f2bb8f11fba9">TreeBuilders::isBinarySearchTree</a></div><div class="ttdeci">static bool isBinarySearchTree(TreeNode *root)</div><div class="ttdoc">Проверка, является ли дерево корректным бинарным деревом поиска</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:490</div></div>
+<div class="ttc" id="aclass_tree_builders_html_a5749c9944f1fcf93b6f2da74d69ee467"><div class="ttname"><a href="class_tree_builders.html#a5749c9944f1fcf93b6f2da74d69ee467">TreeBuilders::insertDBNode</a></div><div class="ttdeci">static DBNode * insertDBNode(DBNode *root, int key)</div><div class="ttdoc">Вставка одного ключа в ДБД</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:58</div></div>
+<div class="ttc" id="aclass_tree_builders_html_a73f871141bc4e6141b2eaece92a7222c"><div class="ttname"><a href="class_tree_builders.html#a73f871141bc4e6141b2eaece92a7222c">TreeBuilders::insertRecursive</a></div><div class="ttdeci">static DBNode * insertRecursive(DBNode *node, int key, int &amp;promotedKey, DBNode *&amp;newChild, bool &amp;wasSplit)</div><div class="ttdoc">Рекурсивная вставка ключа в ДБД</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:115</div></div>
+<div class="ttc" id="aclass_tree_builders_html_a7438868e352b1f685412657a53fddf19"><div class="ttname"><a href="class_tree_builders.html#a7438868e352b1f685412657a53fddf19">TreeBuilders::deleteDBTree</a></div><div class="ttdeci">static void deleteDBTree(DBNode *root)</div><div class="ttdoc">Рекурсивное удаление ДБД</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:305</div></div>
+<div class="ttc" id="aclass_tree_builders_html_a9158b04fad5c79abded9e394ba7d1365"><div class="ttname"><a href="class_tree_builders.html#a9158b04fad5c79abded9e394ba7d1365">TreeBuilders::getHeight</a></div><div class="ttdeci">static int getHeight(TreeNode *node)</div><div class="ttdoc">Получение высоты узла АВЛ-дерева</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:387</div></div>
+<div class="ttc" id="aclass_tree_builders_html_aa47471abaa93819a7b6c0e9e13f70d21"><div class="ttname"><a href="class_tree_builders.html#aa47471abaa93819a7b6c0e9e13f70d21">TreeBuilders::buildAVLTree</a></div><div class="ttdeci">static TreeNode * buildAVLTree(const std::vector&lt; int &gt; &amp;data)</div><div class="ttdoc">Построение АВЛ-дерева из последовательности ключей</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:331</div></div>
+<div class="ttc" id="aclass_tree_builders_html_ad3a06c07ed7d04ce72e6992e0c155453"><div class="ttname"><a href="class_tree_builders.html#ad3a06c07ed7d04ce72e6992e0c155453">TreeBuilders::buildDBTree</a></div><div class="ttdeci">static DBNode * buildDBTree(const std::vector&lt; int &gt; &amp;data)</div><div class="ttdoc">Построение ДБД (2-3 дерева) из последовательности ключей</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:35</div></div>
+<div class="ttc" id="aclass_tree_builders_html_ada5dbe5295b1f0902ffd7d01732a0425"><div class="ttname"><a href="class_tree_builders.html#ada5dbe5295b1f0902ffd7d01732a0425">TreeBuilders::deleteTree</a></div><div class="ttdeci">static void deleteTree(TreeNode *root)</div><div class="ttdoc">Рекурсивное удаление бинарного дерева (АВЛ).</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:472</div></div>
+<div class="ttc" id="aclass_tree_builders_html_ade8f432ef888b4d4e4427a2dac05b26a"><div class="ttname"><a href="class_tree_builders.html#ade8f432ef888b4d4e4427a2dac05b26a">TreeBuilders::rotateRight</a></div><div class="ttdeci">static TreeNode * rotateRight(TreeNode *y)</div><div class="ttdoc">Правый поворот (LL-поворот) для балансировки АВЛ-дерева</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:449</div></div>
+<div class="ttc" id="aclass_tree_builders_html_ae5af001988f35d1a88a7ac17fc0342ca"><div class="ttname"><a href="class_tree_builders.html#ae5af001988f35d1a88a7ac17fc0342ca">TreeBuilders::isBSTRecursive</a></div><div class="ttdeci">static bool isBSTRecursive(TreeNode *node, int minValue, int maxValue)</div><div class="ttdoc">Рекурсивная проверка свойства BST.</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:505</div></div>
+<div class="ttc" id="aclass_tree_builders_html_af84c859eb194aee82e7a868074751144"><div class="ttname"><a href="class_tree_builders.html#af84c859eb194aee82e7a868074751144">TreeBuilders::insertAVL</a></div><div class="ttdeci">static TreeNode * insertAVL(TreeNode *node, int key)</div><div class="ttdoc">Вставка ключа в АВЛ-дерево</div><div class="ttdef"><b>Определения</b> tree_builders.cpp:356</div></div>
+<div class="ttc" id="adb__node_8h_html"><div class="ttname"><a href="db__node_8h.html">db_node.h</a></div></div>
+<div class="ttc" id="astruct_d_b_node_html"><div class="ttname"><a href="struct_d_b_node.html">DBNode</a></div><div class="ttdoc">Узел 2-3 дерева (ДБД).</div><div class="ttdef"><b>Определения</b> db_node.h:10</div></div>
+<div class="ttc" id="astruct_tree_node_html"><div class="ttname"><a href="struct_tree_node.html">TreeNode</a></div><div class="ttdef"><b>Определения</b> tree_node.h:13</div></div>
+<div class="ttc" id="atree__node_8h_html"><div class="ttname"><a href="tree__node_8h.html">tree_node.h</a></div><div class="ttdoc">Узел бинарного дерева / АВЛ-дерева</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="tree__builders_8h.html">tree_builders.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

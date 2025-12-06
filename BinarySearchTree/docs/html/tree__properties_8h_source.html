@@ -1,0 +1,176 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторные работы по деревьям поиска: Исходный файл tree_properties.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторные работы по деревьям поиска
+   </div>
+   <div id="projectbrief">ИСДП, СДП, АВЛ и B-деревья</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('tree__properties_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">tree_properties.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="tree__properties_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#ifndef TREE_PROPERTIES_H</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#define TREE_PROPERTIES_H</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &quot;<a class="code" href="tree__node_8h.html">tree_node.h</a>&quot;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &quot;<a class="code" href="db__node_8h.html">db_node.h</a>&quot;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="class_tree_properties.html">   33</a></span><span class="keyword">class </span><a class="code hl_class" href="class_tree_properties.html">TreeProperties</a> {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="comment">// ================== Характеристики АВЛ-деревьев ==================</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_properties.html#a500c608c4f864442f9b1327d9b75eae4">calculateSize</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* root);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_properties.html#abf96c0593f0fc749f3b610a8747d75b2">calculateHeight</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* root);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_properties.html#a58da077b8fc393534e92205b8a190255">calculateCheckSum</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* root);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keyword">static</span> <span class="keywordtype">double</span> <a class="code hl_function" href="class_tree_properties.html#af60d52bcb3526449d788279e283be667">calculateAverageHeight</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* root);</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <span class="keyword">static</span> std::vector&lt;int&gt; <a class="code hl_function" href="class_tree_properties.html#a2788041ab64c9d4f9d299b7830958170">inOrderTraversal</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* root);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* <a class="code hl_function" href="class_tree_properties.html#ab2762bb415141ece8d5d9ab78cac8192">searchNode</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* root, <span class="keywordtype">int</span> key);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="comment">// ================== Характеристики ДБД (2-3 дерева) ==================</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_properties.html#a32882662f0185c26efb4c2c4c57470ce">calculateSizeDB</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* root);</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_properties.html#a3fdd7b8d4a09b06077ad2c14f250689a">calculateHeightDB</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* root);</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span></div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_properties.html#a4d9be78125001114a6c4b478617582ec">calculateLevelsDB</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* root);</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_tree_properties.html#a0abd15a75e6cf692339b450ef8f38c3c">calculateCheckSumDB</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* root);</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span></div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno"><a class="line" href="class_tree_properties.html#ab9850a56d8baf5533f3d1dcdbac881ee">  181</a></span>    <span class="keyword">static</span> <span class="keywordtype">double</span> <a class="code hl_function" href="class_tree_properties.html#ab9850a56d8baf5533f3d1dcdbac881ee">calculateAverageHeightDB</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* root);</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    <span class="keyword">static</span> <a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* <a class="code hl_function" href="class_tree_properties.html#a59b985806a2bd54481f3cf2fe7fd18b0">searchNodeDB</a>(<a class="code hl_struct" href="struct_d_b_node.html">DBNode</a>* root, <span class="keywordtype">int</span> key);</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span> </div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>    <span class="comment">// ================== Вспомогательные функции для АВЛ ==================</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span></div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_tree_properties.html#a940ad5f74bade9920215ed49c8710d9d">inOrderRecursive</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* node, std::vector&lt;int&gt;&amp; result);</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span></div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_tree_properties.html#a0e8fc74492d58ed192ec9d149836dd30">calculateAverageHeightRecursive</a>(<a class="code hl_struct" href="struct_tree_node.html">TreeNode</a>* node, <span class="keywordtype">int</span> currentHeight,</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>        <span class="keywordtype">double</span>&amp; totalHeight, <span class="keywordtype">int</span>&amp; leafCount);</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>};</div>
+</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span> </div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span><span class="preprocessor">#endif </span><span class="comment">// TREE_PROPERTIES_H</span></div>
+<div class="ttc" id="aclass_tree_properties_html"><div class="ttname"><a href="class_tree_properties.html">TreeProperties</a></div><div class="ttdoc">Класс для вычисления характеристик деревьев поиска</div><div class="ttdef"><b>Определения</b> tree_properties.h:33</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a0abd15a75e6cf692339b450ef8f38c3c"><div class="ttname"><a href="class_tree_properties.html#a0abd15a75e6cf692339b450ef8f38c3c">TreeProperties::calculateCheckSumDB</a></div><div class="ttdeci">static int calculateCheckSumDB(DBNode *root)</div><div class="ttdoc">Вычисление контрольной суммы ДБД</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:230</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a0e8fc74492d58ed192ec9d149836dd30"><div class="ttname"><a href="class_tree_properties.html#a0e8fc74492d58ed192ec9d149836dd30">TreeProperties::calculateAverageHeightRecursive</a></div><div class="ttdeci">static void calculateAverageHeightRecursive(TreeNode *node, int currentHeight, double &amp;totalHeight, int &amp;leafCount)</div><div class="ttdoc">Вспомогательная рекурсивная функция для вычисления средней высоты</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:113</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a2788041ab64c9d4f9d299b7830958170"><div class="ttname"><a href="class_tree_properties.html#a2788041ab64c9d4f9d299b7830958170">TreeProperties::inOrderTraversal</a></div><div class="ttdeci">static std::vector&lt; int &gt; inOrderTraversal(TreeNode *root)</div><div class="ttdoc">In-order обход АВЛ-дерева</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:140</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a32882662f0185c26efb4c2c4c57470ce"><div class="ttname"><a href="class_tree_properties.html#a32882662f0185c26efb4c2c4c57470ce">TreeProperties::calculateSizeDB</a></div><div class="ttdeci">static int calculateSizeDB(DBNode *root)</div><div class="ttdoc">Вычисление размера ДБД (количество ключей).</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:208</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a3fdd7b8d4a09b06077ad2c14f250689a"><div class="ttname"><a href="class_tree_properties.html#a3fdd7b8d4a09b06077ad2c14f250689a">TreeProperties::calculateHeightDB</a></div><div class="ttdeci">static int calculateHeightDB(DBNode *root)</div><div class="ttdoc">Вычисление высоты ДБД как бинарного дерева</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:255</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a4d9be78125001114a6c4b478617582ec"><div class="ttname"><a href="class_tree_properties.html#a4d9be78125001114a6c4b478617582ec">TreeProperties::calculateLevelsDB</a></div><div class="ttdeci">static int calculateLevelsDB(DBNode *root)</div><div class="ttdoc">Вычисление количества уровней ДБД</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:280</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a500c608c4f864442f9b1327d9b75eae4"><div class="ttname"><a href="class_tree_properties.html#a500c608c4f864442f9b1327d9b75eae4">TreeProperties::calculateSize</a></div><div class="ttdeci">static int calculateSize(TreeNode *root)</div><div class="ttdoc">Вычисление размера АВЛ-дерева (количество узлов).</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:35</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a58da077b8fc393534e92205b8a190255"><div class="ttname"><a href="class_tree_properties.html#a58da077b8fc393534e92205b8a190255">TreeProperties::calculateCheckSum</a></div><div class="ttdeci">static int calculateCheckSum(TreeNode *root)</div><div class="ttdoc">Вычисление контрольной суммы АВЛ-дерева</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:70</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a59b985806a2bd54481f3cf2fe7fd18b0"><div class="ttname"><a href="class_tree_properties.html#a59b985806a2bd54481f3cf2fe7fd18b0">TreeProperties::searchNodeDB</a></div><div class="ttdeci">static DBNode * searchNodeDB(DBNode *root, int key)</div><div class="ttdoc">Поиск ключа в ДБД</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:364</div></div>
+<div class="ttc" id="aclass_tree_properties_html_a940ad5f74bade9920215ed49c8710d9d"><div class="ttname"><a href="class_tree_properties.html#a940ad5f74bade9920215ed49c8710d9d">TreeProperties::inOrderRecursive</a></div><div class="ttdeci">static void inOrderRecursive(TreeNode *node, std::vector&lt; int &gt; &amp;result)</div><div class="ttdoc">Вспомогательная рекурсивная функция для in-order обхода</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:152</div></div>
+<div class="ttc" id="aclass_tree_properties_html_ab2762bb415141ece8d5d9ab78cac8192"><div class="ttname"><a href="class_tree_properties.html#ab2762bb415141ece8d5d9ab78cac8192">TreeProperties::searchNode</a></div><div class="ttdeci">static TreeNode * searchNode(TreeNode *root, int key)</div><div class="ttdoc">Поиск узла в АВЛ-дереве</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:176</div></div>
+<div class="ttc" id="aclass_tree_properties_html_ab9850a56d8baf5533f3d1dcdbac881ee"><div class="ttname"><a href="class_tree_properties.html#ab9850a56d8baf5533f3d1dcdbac881ee">TreeProperties::calculateAverageHeightDB</a></div><div class="ttdeci">static double calculateAverageHeightDB(DBNode *root)</div><div class="ttdoc">Вычисление средней высоты ДБД как двоичного дерева</div></div>
+<div class="ttc" id="aclass_tree_properties_html_abf96c0593f0fc749f3b610a8747d75b2"><div class="ttname"><a href="class_tree_properties.html#abf96c0593f0fc749f3b610a8747d75b2">TreeProperties::calculateHeight</a></div><div class="ttdeci">static int calculateHeight(TreeNode *root)</div><div class="ttdoc">Вычисление высоты АВЛ-дерева</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:52</div></div>
+<div class="ttc" id="aclass_tree_properties_html_af60d52bcb3526449d788279e283be667"><div class="ttname"><a href="class_tree_properties.html#af60d52bcb3526449d788279e283be667">TreeProperties::calculateAverageHeight</a></div><div class="ttdeci">static double calculateAverageHeight(TreeNode *root)</div><div class="ttdoc">Вычисление средней высоты АВЛ-дерева</div><div class="ttdef"><b>Определения</b> tree_properties.cpp:88</div></div>
+<div class="ttc" id="adb__node_8h_html"><div class="ttname"><a href="db__node_8h.html">db_node.h</a></div></div>
+<div class="ttc" id="astruct_d_b_node_html"><div class="ttname"><a href="struct_d_b_node.html">DBNode</a></div><div class="ttdoc">Узел 2-3 дерева (ДБД).</div><div class="ttdef"><b>Определения</b> db_node.h:10</div></div>
+<div class="ttc" id="astruct_tree_node_html"><div class="ttname"><a href="struct_tree_node.html">TreeNode</a></div><div class="ttdef"><b>Определения</b> tree_node.h:13</div></div>
+<div class="ttc" id="atree__node_8h_html"><div class="ttname"><a href="tree__node_8h.html">tree_node.h</a></div><div class="ttdoc">Узел бинарного дерева / АВЛ-дерева</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="tree__properties_8h.html">tree_properties.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

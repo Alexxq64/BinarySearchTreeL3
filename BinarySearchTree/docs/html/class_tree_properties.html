@@ -1,0 +1,808 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторные работы по деревьям поиска: Класс TreeProperties</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторные работы по деревьям поиска
+   </div>
+   <div id="projectbrief">ИСДП, СДП, АВЛ и B-деревья</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_tree_properties.html','','class_tree_properties-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс TreeProperties</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для вычисления характеристик деревьев поиска  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="tree__properties_8h_source.html">tree_properties.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:a500c608c4f864442f9b1327d9b75eae4" id="r_a500c608c4f864442f9b1327d9b75eae4"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a500c608c4f864442f9b1327d9b75eae4">calculateSize</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *root)</td></tr>
+<tr class="memdesc:a500c608c4f864442f9b1327d9b75eae4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление размера АВЛ-дерева (количество узлов).  <br /></td></tr>
+<tr class="memitem:abf96c0593f0fc749f3b610a8747d75b2" id="r_abf96c0593f0fc749f3b610a8747d75b2"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf96c0593f0fc749f3b610a8747d75b2">calculateHeight</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *root)</td></tr>
+<tr class="memdesc:abf96c0593f0fc749f3b610a8747d75b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление высоты АВЛ-дерева  <br /></td></tr>
+<tr class="memitem:a58da077b8fc393534e92205b8a190255" id="r_a58da077b8fc393534e92205b8a190255"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58da077b8fc393534e92205b8a190255">calculateCheckSum</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *root)</td></tr>
+<tr class="memdesc:a58da077b8fc393534e92205b8a190255"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление контрольной суммы АВЛ-дерева  <br /></td></tr>
+<tr class="memitem:af60d52bcb3526449d788279e283be667" id="r_af60d52bcb3526449d788279e283be667"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af60d52bcb3526449d788279e283be667">calculateAverageHeight</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *root)</td></tr>
+<tr class="memdesc:af60d52bcb3526449d788279e283be667"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление средней высоты АВЛ-дерева  <br /></td></tr>
+<tr class="memitem:a2788041ab64c9d4f9d299b7830958170" id="r_a2788041ab64c9d4f9d299b7830958170"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2788041ab64c9d4f9d299b7830958170">inOrderTraversal</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *root)</td></tr>
+<tr class="memdesc:a2788041ab64c9d4f9d299b7830958170"><td class="mdescLeft">&#160;</td><td class="mdescRight">In-order обход АВЛ-дерева  <br /></td></tr>
+<tr class="memitem:ab2762bb415141ece8d5d9ab78cac8192" id="r_ab2762bb415141ece8d5d9ab78cac8192"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_tree_node.html">TreeNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2762bb415141ece8d5d9ab78cac8192">searchNode</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *root, int key)</td></tr>
+<tr class="memdesc:ab2762bb415141ece8d5d9ab78cac8192"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поиск узла в АВЛ-дереве  <br /></td></tr>
+<tr class="memitem:a32882662f0185c26efb4c2c4c57470ce" id="r_a32882662f0185c26efb4c2c4c57470ce"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32882662f0185c26efb4c2c4c57470ce">calculateSizeDB</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *root)</td></tr>
+<tr class="memdesc:a32882662f0185c26efb4c2c4c57470ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление размера ДБД (количество ключей).  <br /></td></tr>
+<tr class="memitem:a3fdd7b8d4a09b06077ad2c14f250689a" id="r_a3fdd7b8d4a09b06077ad2c14f250689a"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fdd7b8d4a09b06077ad2c14f250689a">calculateHeightDB</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *root)</td></tr>
+<tr class="memdesc:a3fdd7b8d4a09b06077ad2c14f250689a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление высоты ДБД как бинарного дерева  <br /></td></tr>
+<tr class="memitem:a4d9be78125001114a6c4b478617582ec" id="r_a4d9be78125001114a6c4b478617582ec"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d9be78125001114a6c4b478617582ec">calculateLevelsDB</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *root)</td></tr>
+<tr class="memdesc:a4d9be78125001114a6c4b478617582ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление количества уровней ДБД  <br /></td></tr>
+<tr class="memitem:a0abd15a75e6cf692339b450ef8f38c3c" id="r_a0abd15a75e6cf692339b450ef8f38c3c"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0abd15a75e6cf692339b450ef8f38c3c">calculateCheckSumDB</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *root)</td></tr>
+<tr class="memdesc:a0abd15a75e6cf692339b450ef8f38c3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление контрольной суммы ДБД  <br /></td></tr>
+<tr class="memitem:ab9850a56d8baf5533f3d1dcdbac881ee" id="r_ab9850a56d8baf5533f3d1dcdbac881ee"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9850a56d8baf5533f3d1dcdbac881ee">calculateAverageHeightDB</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *root)</td></tr>
+<tr class="memdesc:ab9850a56d8baf5533f3d1dcdbac881ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление средней высоты ДБД как двоичного дерева  <br /></td></tr>
+<tr class="memitem:a59b985806a2bd54481f3cf2fe7fd18b0" id="r_a59b985806a2bd54481f3cf2fe7fd18b0"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_d_b_node.html">DBNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59b985806a2bd54481f3cf2fe7fd18b0">searchNodeDB</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *root, int key)</td></tr>
+<tr class="memdesc:a59b985806a2bd54481f3cf2fe7fd18b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поиск ключа в ДБД  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Закрытые статические члены</h2></td></tr>
+<tr class="memitem:a940ad5f74bade9920215ed49c8710d9d" id="r_a940ad5f74bade9920215ed49c8710d9d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a940ad5f74bade9920215ed49c8710d9d">inOrderRecursive</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *node, std::vector&lt; int &gt; &amp;result)</td></tr>
+<tr class="memdesc:a940ad5f74bade9920215ed49c8710d9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вспомогательная рекурсивная функция для in-order обхода  <br /></td></tr>
+<tr class="memitem:a0e8fc74492d58ed192ec9d149836dd30" id="r_a0e8fc74492d58ed192ec9d149836dd30"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e8fc74492d58ed192ec9d149836dd30">calculateAverageHeightRecursive</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *node, int currentHeight, double &amp;totalHeight, int &amp;leafCount)</td></tr>
+<tr class="memdesc:a0e8fc74492d58ed192ec9d149836dd30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вспомогательная рекурсивная функция для вычисления средней высоты  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для вычисления характеристик деревьев поиска </p>
+<p>Класс предоставляет набор статических методов для анализа характеристик двух типов сбалансированных деревьев поиска: АВЛ-деревьев и ДБД (2-3 деревьев).</p>
+<p>Методы разделены на две группы: для АВЛ-деревьев и для ДБД, учитывая различия в структурах этих деревьев. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="af60d52bcb3526449d788279e283be667" name="af60d52bcb3526449d788279e283be667"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af60d52bcb3526449d788279e283be667">&#9670;&#160;</a></span>calculateAverageHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double TreeProperties::calculateAverageHeight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление средней высоты АВЛ-дерева </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>double Средняя длина пути от корня до листьев</dd></dl>
+<p>Средняя высота вычисляется как сумма высот всех листьев, деленная на количество листьев. Это важная метрика эффективности дерева для операций поиска.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Для сбалансированного дерева средняя высота близка к log₂(n)</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>double Средняя высота дерева (средняя длина пути от корня до листа)</dd></dl>
+<p>Средняя высота вычисляется как сумма высот всех листьев, деленная на количество листьев. Это важная характеристика, показывающая эффективность структуры данных для операций поиска.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Меньшая средняя высота означает более эффективную структуру для поиска </dd></dl>
+
+</div>
+</div>
+<a id="ab9850a56d8baf5533f3d1dcdbac881ee" name="ab9850a56d8baf5533f3d1dcdbac881ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9850a56d8baf5533f3d1dcdbac881ee">&#9670;&#160;</a></span>calculateAverageHeightDB()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double TreeProperties::calculateAverageHeightDB </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление средней высоты ДБД как двоичного дерева </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>double Средняя длина пути от корня до ключей</dd></dl>
+<p>Вычисляет среднюю высоту ключей ДБД в его бинарном представлении. Учитывает, что ключи в одном узле находятся на одном уровне (горизонтальные связи). Используется для сравнения со средней высотой АВЛ-дерева. </p>
+
+</div>
+</div>
+<a id="a0e8fc74492d58ed192ec9d149836dd30" name="a0e8fc74492d58ed192ec9d149836dd30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e8fc74492d58ed192ec9d149836dd30">&#9670;&#160;</a></span>calculateAverageHeightRecursive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TreeProperties::calculateAverageHeightRecursive </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>currentHeight</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double &amp;</td>          <td class="paramname"><span class="paramname"><em>totalHeight</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>leafCount</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вспомогательная рекурсивная функция для вычисления средней высоты </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел дерева </td></tr>
+    <tr><td class="paramname">currentHeight</td><td>Высота текущего узла от корня </td></tr>
+    <tr><td class="paramname">totalHeight[out]</td><td>Суммарная высота всех листьев </td></tr>
+    <tr><td class="paramname">leafCount[out]</td><td>Количество листьев в дереве</td></tr>
+    <tr><td class="paramname">node</td><td>Текущий узел дерева </td></tr>
+    <tr><td class="paramname">currentHeight</td><td>Высота текущего узла от корня </td></tr>
+    <tr><td class="paramname">totalHeight[out]</td><td>Суммарная высота всех листьев </td></tr>
+    <tr><td class="paramname">leafCount[out]</td><td>Количество листьев в дереве</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Функция обходит дерево в глубину, накапливая информацию о листьях. Когда достигается лист (узел без детей), его высота добавляется к totalHeight и увеличивается счетчик leafCount. </p>
+
+</div>
+</div>
+<a id="a58da077b8fc393534e92205b8a190255" name="a58da077b8fc393534e92205b8a190255"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58da077b8fc393534e92205b8a190255">&#9670;&#160;</a></span>calculateCheckSum()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeProperties::calculateCheckSum </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление контрольной суммы АВЛ-дерева </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Сумма всех ключей в дереве</dd></dl>
+<p>Контрольная сумма используется для проверки корректности построения различных типов деревьев из одного набора данных. Должна совпадать с контрольной суммой ДБД, построенного из тех же данных.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Сумма всех ключей в дереве</dd></dl>
+<p>Контрольная сумма используется для проверки корректности построения различных типов деревьев из одного набора данных. Вычисляется рекурсивно: сумма = ключ_корня + сумма(левое) + сумма(правое). </p>
+
+</div>
+</div>
+<a id="a0abd15a75e6cf692339b450ef8f38c3c" name="a0abd15a75e6cf692339b450ef8f38c3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0abd15a75e6cf692339b450ef8f38c3c">&#9670;&#160;</a></span>calculateCheckSumDB()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeProperties::calculateCheckSumDB </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление контрольной суммы ДБД </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Сумма всех ключей в дереве</dd></dl>
+<p>Контрольная сумма ДБД должна совпадать с контрольной суммой АВЛ-дерева, построенного из того же набора данных. Это проверка корректности реализации.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Сумма всех ключей в дереве</dd></dl>
+<p>Контрольная сумма ДБД должна совпадать с контрольной суммой АВЛ-дерева, построенного из того же набора данных. Это проверка корректности реализации.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Совпадение контрольных сумм подтверждает, что оба дерева содержат одинаковые наборы ключей </dd></dl>
+
+</div>
+</div>
+<a id="abf96c0593f0fc749f3b610a8747d75b2" name="abf96c0593f0fc749f3b610a8747d75b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf96c0593f0fc749f3b610a8747d75b2">&#9670;&#160;</a></span>calculateHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeProperties::calculateHeight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление высоты АВЛ-дерева </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Высота дерева (длина самого длинного пути от корня до листа)</dd></dl>
+<p>Высота вычисляется рекурсивно: 1 + max(высота(левое), высота(правое)). Высота пустого дерева равна 0, высота листа равна 1.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Высота дерева (0 для пустого дерева)</dd></dl>
+<p>Высота дерева определяется как максимальная длина пути от корня до листа. Вычисляется рекурсивно: высота = 1 + max(высота(левое), высота(правое)).</p>
+<dl class="section note"><dt>Заметки</dt><dd>Для сбалансированного АВЛ-дерева высота ≈ O(log n) </dd></dl>
+
+</div>
+</div>
+<a id="a3fdd7b8d4a09b06077ad2c14f250689a" name="a3fdd7b8d4a09b06077ad2c14f250689a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fdd7b8d4a09b06077ad2c14f250689a">&#9670;&#160;</a></span>calculateHeightDB()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeProperties::calculateHeightDB </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление высоты ДБД как бинарного дерева </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Высота дерева в бинарном представлении</dd></dl>
+<p>Вычисляет высоту ДБД, если рассматривать его как обычное двоичное дерево (с учетом горизонтальных связей между ключами в одном узле). Используется для сравнения с высотой АВЛ-дерева.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Теоретическая оценка: h_двоичное ≤ 2·log₂n</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Высота дерева в терминах бинарного дерева</dd></dl>
+<p>Для сравнения с АВЛ-деревом ДБД рассматривается как бинарное дерево. Высота вычисляется как максимальная длина пути от корня до самого глубокого узла в бинарном представлении.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Эта высота используется для сравнения с высотой АВЛ-дерева </dd></dl>
+
+</div>
+</div>
+<a id="a4d9be78125001114a6c4b478617582ec" name="a4d9be78125001114a6c4b478617582ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d9be78125001114a6c4b478617582ec">&#9670;&#160;</a></span>calculateLevelsDB()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeProperties::calculateLevelsDB </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление количества уровней ДБД </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Количество уровней (страниц) ДБД</dd></dl>
+<p>Вычисляет количество уровней ДБД как многоточного дерева. В 2-3 дереве все листья находятся на одном уровне, что гарантирует сбалансированность. Количество уровней показывает глубину дерева в терминах 2-3 структуры.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Теоретическая оценка: h_ДБД ≤ log₂n </dd>
+<dd>
+Всегда ≤ высоте как бинарного дерева</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Количество уровней в 2-3 дереве</dd></dl>
+<p>Количество уровней ДБД - это глубина дерева в терминах 2-3 дерева, где все листья находятся на одном уровне. Вычисляется спуском по левому краю дерева до листа.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Для корректного 2-3 дерева все листья находятся на одном уровне, поэтому достаточно спуститься по любому пути до листа </dd></dl>
+
+</div>
+</div>
+<a id="a500c608c4f864442f9b1327d9b75eae4" name="a500c608c4f864442f9b1327d9b75eae4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a500c608c4f864442f9b1327d9b75eae4">&#9670;&#160;</a></span>calculateSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeProperties::calculateSize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление размера АВЛ-дерева (количество узлов). </p>
+<p>Вычисление размера (количества узлов) АВЛ-дерева</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Количество узлов в дереве (0 для пустого дерева)</dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>Временная сложность: O(n), где n - количество узлов</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Количество узлов в дереве (0 для пустого дерева)</dd></dl>
+<p>Используется рекурсивный подсчет узлов: размер дерева = 1 (корень) + размер левого поддерева + размер правого поддерева.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Временная сложность: O(n), где n - количество узлов </dd></dl>
+
+</div>
+</div>
+<a id="a32882662f0185c26efb4c2c4c57470ce" name="a32882662f0185c26efb4c2c4c57470ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32882662f0185c26efb4c2c4c57470ce">&#9670;&#160;</a></span>calculateSizeDB()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeProperties::calculateSizeDB </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление размера ДБД (количество ключей). </p>
+<p>Вычисление размера (количества ключей) ДБД</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Общее количество ключей в дереве</dd></dl>
+<p>В отличие от бинарных деревьев, где размер - это количество узлов, для ДБД размер - это общее количество ключей. Каждый узел ДБД может содержать 1 или 2 ключа.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Количество ключей в дереве</dd></dl>
+<p>Размер ДБД вычисляется рекурсивно: сумма ключей в текущем узле + сумма размеров всех детей. Для ДБД узел может содержать 1 или 2 ключа.</p>
+<dl class="section note"><dt>Заметки</dt><dd>В отличие от бинарных деревьев, в ДБД узел может содержать несколько ключей </dd></dl>
+
+</div>
+</div>
+<a id="a940ad5f74bade9920215ed49c8710d9d" name="a940ad5f74bade9920215ed49c8710d9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a940ad5f74bade9920215ed49c8710d9d">&#9670;&#160;</a></span>inOrderRecursive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TreeProperties::inOrderRecursive </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>result</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вспомогательная рекурсивная функция для in-order обхода </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел дерева </td></tr>
+    <tr><td class="paramname">result[out]</td><td>Вектор для накопления ключей в порядке обхода </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2788041ab64c9d4f9d299b7830958170" name="a2788041ab64c9d4f9d299b7830958170"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2788041ab64c9d4f9d299b7830958170">&#9670;&#160;</a></span>inOrderTraversal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; int &gt; TreeProperties::inOrderTraversal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>In-order обход АВЛ-дерева </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;int&gt; Вектор ключей в отсортированном порядке</dd></dl>
+<p>In-order обход бинарного дерева поиска всегда возвращает ключи в отсортированном порядке. Используется для проверки корректности построения дерева и сравнения с другими типами деревьев.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>std::vector&lt;int&gt; Вектор ключей в порядке возрастания</dd></dl>
+<p>In-order обход бинарного дерева поиска всегда возвращает ключи в отсортированном порядке. Это свойство используется для проверки корректности построения дерева.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Для корректного BST результат всегда должен быть отсортирован </dd></dl>
+
+</div>
+</div>
+<a id="ab2762bb415141ece8d5d9ab78cac8192" name="ab2762bb415141ece8d5d9ab78cac8192"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2762bb415141ece8d5d9ab78cac8192">&#9670;&#160;</a></span>searchNode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_tree_node.html">TreeNode</a> * TreeProperties::searchNode </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>key</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Поиск узла в АВЛ-дереве </p>
+<p>Поиск узла с заданным ключом в АВЛ-дереве</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для поиска </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Указатель на найденный узел или nullptr</dd></dl>
+<p>Использует стандартный алгоритм поиска в BST. Временная сложность O(log n) для сбалансированного АВЛ-дерева.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень АВЛ-дерева </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для поиска </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Указатель на найденный узел или nullptr если ключ не найден</dd></dl>
+<p>Используется итеративный алгоритм поиска в BST. На каждом шаге:</p><ol type="1">
+<li>Если ключ равен ключу текущего узла - узел найден</li>
+<li>Если ключ меньше - переходим в левое поддерево</li>
+<li>Если ключ больше - переходим в правое поддерево</li>
+</ol>
+<dl class="section note"><dt>Заметки</dt><dd>Временная сложность: O(h), где h - высота дерева </dd>
+<dd>
+Для АВЛ-дерева h = O(log n) </dd></dl>
+
+</div>
+</div>
+<a id="a59b985806a2bd54481f3cf2fe7fd18b0" name="a59b985806a2bd54481f3cf2fe7fd18b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59b985806a2bd54481f3cf2fe7fd18b0">&#9670;&#160;</a></span>searchNodeDB()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_d_b_node.html">DBNode</a> * TreeProperties::searchNodeDB </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>key</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Поиск ключа в ДБД </p>
+<p>Поиск узла с заданным ключом в ДБД</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для поиска </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>DBNode* Указатель на узел, содержащий ключ, или nullptr</dd></dl>
+<p>Алгоритм поиска в 2-3 дереве последовательно проверяет ключи в каждом узле и переходит к соответствующему ребенку. Все листья находятся на одном уровне, что гарантирует логарифмическую сложность поиска.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Временная сложность: O(log n)</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел для поиска (начинается с корня) </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для поиска </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>DBNode* Указатель на узел, содержащий ключ, или nullptr</dd></dl>
+<p>Алгоритм поиска в 2-3 дереве:</p><ol type="1">
+<li>Проверяем ключи в текущем узле</li>
+<li>Если ключ найден - возвращаем текущий узел</li>
+<li>Если узел лист и ключ не найден - возвращаем nullptr</li>
+<li>Определяем, в какого ребенка идти, и рекурсивно продолжаем поиск</li>
+</ol>
+<dl class="section note"><dt>Заметки</dt><dd>Временная сложность: O(log n), где n - количество ключей </dd>
+<dd>
+Все листья находятся на одном уровне, что гарантирует логарифмическую сложность </dd></dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="tree__properties_8h_source.html">tree_properties.h</a></li>
+<li><a class="el" href="tree__properties_8cpp.html">tree_properties.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_tree_properties.html">TreeProperties</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,888 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторные работы по деревьям поиска: Класс TreeBuilders</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторные работы по деревьям поиска
+   </div>
+   <div id="projectbrief">ИСДП, СДП, АВЛ и B-деревья</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_tree_builders.html','','class_tree_builders-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс TreeBuilders</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для построения различных типов деревьев поиска  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="tree__builders_8h_source.html">tree_builders.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:aa47471abaa93819a7b6c0e9e13f70d21" id="r_aa47471abaa93819a7b6c0e9e13f70d21"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_tree_node.html">TreeNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa47471abaa93819a7b6c0e9e13f70d21">buildAVLTree</a> (const std::vector&lt; int &gt; &amp;data)</td></tr>
+<tr class="memdesc:aa47471abaa93819a7b6c0e9e13f70d21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Построение АВЛ-дерева из последовательности ключей  <br /></td></tr>
+<tr class="memitem:af84c859eb194aee82e7a868074751144" id="r_af84c859eb194aee82e7a868074751144"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_tree_node.html">TreeNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af84c859eb194aee82e7a868074751144">insertAVL</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *node, int key)</td></tr>
+<tr class="memdesc:af84c859eb194aee82e7a868074751144"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вставка ключа в АВЛ-дерево  <br /></td></tr>
+<tr class="memitem:a09c24c1bd86c00c9b5c2c6ef342aa22e" id="r_a09c24c1bd86c00c9b5c2c6ef342aa22e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_tree_node.html">TreeNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09c24c1bd86c00c9b5c2c6ef342aa22e">rotateLeft</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *x)</td></tr>
+<tr class="memdesc:a09c24c1bd86c00c9b5c2c6ef342aa22e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Левый поворот (RR-поворот) для балансировки АВЛ-дерева  <br /></td></tr>
+<tr class="memitem:ade8f432ef888b4d4e4427a2dac05b26a" id="r_ade8f432ef888b4d4e4427a2dac05b26a"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_tree_node.html">TreeNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade8f432ef888b4d4e4427a2dac05b26a">rotateRight</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *y)</td></tr>
+<tr class="memdesc:ade8f432ef888b4d4e4427a2dac05b26a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Правый поворот (LL-поворот) для балансировки АВЛ-дерева  <br /></td></tr>
+<tr class="memitem:a9158b04fad5c79abded9e394ba7d1365" id="r_a9158b04fad5c79abded9e394ba7d1365"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9158b04fad5c79abded9e394ba7d1365">getHeight</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *node)</td></tr>
+<tr class="memdesc:a9158b04fad5c79abded9e394ba7d1365"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получение высоты узла АВЛ-дерева  <br /></td></tr>
+<tr class="memitem:a29d7f2173807f2b4cb73adebeff0c9aa" id="r_a29d7f2173807f2b4cb73adebeff0c9aa"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29d7f2173807f2b4cb73adebeff0c9aa">getBalance</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *node)</td></tr>
+<tr class="memdesc:a29d7f2173807f2b4cb73adebeff0c9aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисление баланс-фактора узла АВЛ-дерева  <br /></td></tr>
+<tr class="memitem:ad3a06c07ed7d04ce72e6992e0c155453" id="r_ad3a06c07ed7d04ce72e6992e0c155453"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_d_b_node.html">DBNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3a06c07ed7d04ce72e6992e0c155453">buildDBTree</a> (const std::vector&lt; int &gt; &amp;data)</td></tr>
+<tr class="memdesc:ad3a06c07ed7d04ce72e6992e0c155453"><td class="mdescLeft">&#160;</td><td class="mdescRight">Построение ДБД (2-3 дерева) из последовательности ключей  <br /></td></tr>
+<tr class="memitem:a5749c9944f1fcf93b6f2da74d69ee467" id="r_a5749c9944f1fcf93b6f2da74d69ee467"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_d_b_node.html">DBNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5749c9944f1fcf93b6f2da74d69ee467">insertDBNode</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *root, int key)</td></tr>
+<tr class="memdesc:a5749c9944f1fcf93b6f2da74d69ee467"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вставка одного ключа в ДБД  <br /></td></tr>
+<tr class="memitem:a458c9e60f59c80a42e79d600156fcb19" id="r_a458c9e60f59c80a42e79d600156fcb19"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a458c9e60f59c80a42e79d600156fcb19">inOrderTraversalDB</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *node, std::vector&lt; int &gt; &amp;result)</td></tr>
+<tr class="memdesc:a458c9e60f59c80a42e79d600156fcb19"><td class="mdescLeft">&#160;</td><td class="mdescRight">In-order обход ДБД  <br /></td></tr>
+<tr class="memitem:a7438868e352b1f685412657a53fddf19" id="r_a7438868e352b1f685412657a53fddf19"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7438868e352b1f685412657a53fddf19">deleteDBTree</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *root)</td></tr>
+<tr class="memdesc:a7438868e352b1f685412657a53fddf19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Рекурсивное удаление ДБД  <br /></td></tr>
+<tr class="memitem:ada5dbe5295b1f0902ffd7d01732a0425" id="r_ada5dbe5295b1f0902ffd7d01732a0425"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada5dbe5295b1f0902ffd7d01732a0425">deleteTree</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *root)</td></tr>
+<tr class="memdesc:ada5dbe5295b1f0902ffd7d01732a0425"><td class="mdescLeft">&#160;</td><td class="mdescRight">Рекурсивное удаление бинарного дерева (АВЛ).  <br /></td></tr>
+<tr class="memitem:a54ecd46f86743b472187f2bb8f11fba9" id="r_a54ecd46f86743b472187f2bb8f11fba9"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54ecd46f86743b472187f2bb8f11fba9">isBinarySearchTree</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *root)</td></tr>
+<tr class="memdesc:a54ecd46f86743b472187f2bb8f11fba9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверка, является ли дерево корректным бинарным деревом поиска  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Закрытые статические члены</h2></td></tr>
+<tr class="memitem:a73f871141bc4e6141b2eaece92a7222c" id="r_a73f871141bc4e6141b2eaece92a7222c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_d_b_node.html">DBNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73f871141bc4e6141b2eaece92a7222c">insertRecursive</a> (<a class="el" href="struct_d_b_node.html">DBNode</a> *node, int key, int &amp;promotedKey, <a class="el" href="struct_d_b_node.html">DBNode</a> *&amp;newChild, bool &amp;wasSplit)</td></tr>
+<tr class="memdesc:a73f871141bc4e6141b2eaece92a7222c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Рекурсивная вставка ключа в ДБД  <br /></td></tr>
+<tr class="memitem:ae5af001988f35d1a88a7ac17fc0342ca" id="r_ae5af001988f35d1a88a7ac17fc0342ca"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5af001988f35d1a88a7ac17fc0342ca">isBSTRecursive</a> (<a class="el" href="struct_tree_node.html">TreeNode</a> *node, int minValue, int maxValue)</td></tr>
+<tr class="memdesc:ae5af001988f35d1a88a7ac17fc0342ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Рекурсивная проверка свойства BST.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для построения различных типов деревьев поиска </p>
+<p>Класс предоставляет набор статических методов для построения АВЛ-деревьев и 2-3 деревьев (ДБД), а также вспомогательные операции для работы с ними. Реализация использует классические алгоритмы балансировки и вставки. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="aa47471abaa93819a7b6c0e9e13f70d21" name="aa47471abaa93819a7b6c0e9e13f70d21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa47471abaa93819a7b6c0e9e13f70d21">&#9670;&#160;</a></span>buildAVLTree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_tree_node.html">TreeNode</a> * TreeBuilders::buildAVLTree </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Построение АВЛ-дерева из последовательности ключей </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">data</td><td>Вектор целых чисел (ключи для вставки) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Указатель на корень построенного АВЛ-дерева</dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>Временная сложность: O(n log n), где n - количество ключей</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">data</td><td>Вектор целых чисел (ключи для вставки) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Указатель на корень построенного АВЛ-дерева</dd></dl>
+<p>Функция последовательно вставляет все ключи из входного вектора в АВЛ-дерево, автоматически балансируя дерево после каждой вставки.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Временная сложность: O(n log n), где n - количество ключей </dd></dl>
+
+</div>
+</div>
+<a id="ad3a06c07ed7d04ce72e6992e0c155453" name="ad3a06c07ed7d04ce72e6992e0c155453"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3a06c07ed7d04ce72e6992e0c155453">&#9670;&#160;</a></span>buildDBTree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_d_b_node.html">DBNode</a> * TreeBuilders::buildDBTree </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Построение ДБД (2-3 дерева) из последовательности ключей </p>
+<p>Построение ДБД из последовательности ключей</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">data</td><td>Вектор целых чисел (ключи для вставки) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>DBNode* Указатель на корень построенного 2-3 дерева</dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>Все ключи должны быть различными </dd>
+<dd>
+Временная сложность: O(n log n)</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">data</td><td>Вектор целых чисел (ключи для вставки) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>DBNode* Указатель на корень построенного 2-3 дерева</dd></dl>
+<p>Функция последовательно вставляет все ключи из входного вектора в ДБД, используя алгоритм вставки с расщеплением переполненных узлов.</p>
+<dl class="section note"><dt>Заметки</dt><dd>Временная сложность: O(n log n), где n - количество ключей </dd>
+<dd>
+Все ключи должны быть различными </dd></dl>
+
+</div>
+</div>
+<a id="a7438868e352b1f685412657a53fddf19" name="a7438868e352b1f685412657a53fddf19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7438868e352b1f685412657a53fddf19">&#9670;&#160;</a></span>deleteDBTree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TreeBuilders::deleteDBTree </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Рекурсивное удаление ДБД </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД для удаления</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>После вызова этой функции все указатели на узлы дерева становятся невалидными</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень дерева для удаления</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Функция освобождает всю память, выделенную под узлы ДБД. Используется пост-порядковый обход для безопасного удаления.</p>
+<dl class="section warning"><dt>Предупреждения</dt><dd>После вызова этой функции все указатели на узлы дерева становятся невалидными </dd></dl>
+
+</div>
+</div>
+<a id="ada5dbe5295b1f0902ffd7d01732a0425" name="ada5dbe5295b1f0902ffd7d01732a0425"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada5dbe5295b1f0902ffd7d01732a0425">&#9670;&#160;</a></span>deleteTree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TreeBuilders::deleteTree </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Рекурсивное удаление бинарного дерева (АВЛ). </p>
+<p>Рекурсивное удаление бинарного дерева</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень дерева для удаления</td></tr>
+    <tr><td class="paramname">root</td><td>Указатель на корень дерева для удаления</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Используется пост-порядковый обход для безопасного освобождения памяти. </p>
+
+</div>
+</div>
+<a id="a29d7f2173807f2b4cb73adebeff0c9aa" name="a29d7f2173807f2b4cb73adebeff0c9aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29d7f2173807f2b4cb73adebeff0c9aa">&#9670;&#160;</a></span>getBalance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeBuilders::getBalance </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычисление баланс-фактора узла АВЛ-дерева </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Указатель на узел АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Баланс-фактор = высота(левое) - высота(правое)</dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>Допустимый диапазон для сбалансированного узла: [-1, 1]</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Указатель на узел </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Баланс-фактор = высота(левое) - высота(правое)</dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>Положительное значение означает перевес влево </dd>
+<dd>
+Отрицательное значение означает перевес вправо </dd>
+<dd>
+Допустимый диапазон: [-1, 1] для сбалансированного дерева </dd></dl>
+
+</div>
+</div>
+<a id="a9158b04fad5c79abded9e394ba7d1365" name="a9158b04fad5c79abded9e394ba7d1365"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9158b04fad5c79abded9e394ba7d1365">&#9670;&#160;</a></span>getHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TreeBuilders::getHeight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получение высоты узла АВЛ-дерева </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Указатель на узел АВЛ-дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Высота узла (0 для nullptr)</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Указатель на узел (может быть nullptr) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>int Высота узла (0 для nullptr) </dd></dl>
+
+</div>
+</div>
+<a id="a458c9e60f59c80a42e79d600156fcb19" name="a458c9e60f59c80a42e79d600156fcb19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a458c9e60f59c80a42e79d600156fcb19">&#9670;&#160;</a></span>inOrderTraversalDB()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TreeBuilders::inOrderTraversalDB </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>result</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>In-order обход ДБД </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Указатель на узел ДБД для начала обхода </td></tr>
+    <tr><td class="paramname">result[out]</td><td>Вектор для сохранения ключей в порядке возрастания</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Заметки</dt><dd>Результат обхода всегда будет отсортирован по возрастанию</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел для обхода </td></tr>
+    <tr><td class="paramname">result[out]</td><td>Вектор для сохранения ключей в порядке возрастания</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Алгоритм обхода:</p><ol type="1">
+<li>Если узел лист: добавляем все ключи узла</li>
+<li>Если узел внутренний:<ul>
+<li>Рекурсивно обходим детей[0]</li>
+<li>Добавляем ключ[0]</li>
+<li>Рекурсивно обходим детей[1]</li>
+<li>Если есть ключ[1]: добавляем его и обходим детей[2]</li>
+</ul>
+</li>
+</ol>
+<dl class="section note"><dt>Заметки</dt><dd>Результат обхода всегда будет отсортирован по возрастанию </dd>
+<dd>
+Временная сложность: O(n), где n - количество ключей в дереве </dd></dl>
+
+</div>
+</div>
+<a id="af84c859eb194aee82e7a868074751144" name="af84c859eb194aee82e7a868074751144"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af84c859eb194aee82e7a868074751144">&#9670;&#160;</a></span>insertAVL()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_tree_node.html">TreeNode</a> * TreeBuilders::insertAVL </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>key</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вставка ключа в АВЛ-дерево </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел дерева </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для вставки </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Указатель на новый корень поддерева после балансировки</dd></dl>
+<p>Метод выполняет вставку ключа в АВЛ-дерево с автоматической балансировкой. Поддерживаются четыре типа поворотов: LL, RR, LR, RL.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел для вставки </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для вставки </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Указатель на новый корень поддерева после вставки и балансировки</dd></dl>
+<p>Алгоритм вставки:</p><ol type="1">
+<li>Рекурсивная вставка как в обычное BST</li>
+<li>Обновление высоты текущего узла</li>
+<li>Проверка баланса и выполнение необходимых поворотов:<ul>
+<li>LL (правый поворот)</li>
+<li>RR (левый поворот)</li>
+<li>LR (левый-правый)</li>
+<li>RL (правый-левый)</li>
+</ul>
+</li>
+</ol>
+<dl class="section note"><dt>Заметки</dt><dd>Баланс вычисляется как разность высот левого и правого поддеревьев </dd></dl>
+
+</div>
+</div>
+<a id="a5749c9944f1fcf93b6f2da74d69ee467" name="a5749c9944f1fcf93b6f2da74d69ee467"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5749c9944f1fcf93b6f2da74d69ee467">&#9670;&#160;</a></span>insertDBNode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_d_b_node.html">DBNode</a> * TreeBuilders::insertDBNode </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>key</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вставка одного ключа в ДБД </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для вставки </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>DBNode* Указатель на новый корень дерева после вставки</dd></dl>
+<p>Метод обрабатывает возможное расщепление корня и создание нового корня при необходимости.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень ДБД (может быть nullptr) </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для вставки </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>DBNode* Указатель на новый корень дерева после вставки</dd></dl>
+<p>Алгоритм вставки:</p><ol type="1">
+<li>Если дерево пустое - создаем новый листовой узел</li>
+<li>Рекурсивно вставляем ключ с помощью insertRecursive</li>
+<li>Если произошло расщепление корня - создаем новый корень</li>
+</ol>
+<dl class="section warning"><dt>Предупреждения</dt><dd>Ключ key не должен уже присутствовать в дереве </dd></dl>
+
+</div>
+</div>
+<a id="a73f871141bc4e6141b2eaece92a7222c" name="a73f871141bc4e6141b2eaece92a7222c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73f871141bc4e6141b2eaece92a7222c">&#9670;&#160;</a></span>insertRecursive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_d_b_node.html">DBNode</a> * TreeBuilders::insertRecursive </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>key</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>promotedKey</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_d_b_node.html">DBNode</a> *&amp;</td>          <td class="paramname"><span class="paramname"><em>newChild</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;</td>          <td class="paramname"><span class="paramname"><em>wasSplit</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Рекурсивная вставка ключа в ДБД </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел для обработки </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для вставки </td></tr>
+    <tr><td class="paramname">promotedKey[out]</td><td>Ссылка для возврата ключа, поднимаемого при расщеплении </td></tr>
+    <tr><td class="paramname">newChild[out]</td><td>Ссылка для возврата нового правого ребенка при расщеплении </td></tr>
+    <tr><td class="paramname">wasSplit[out]</td><td>Ссылка для возврата флага расщепления </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>DBNode* Указатель на левую часть узла после возможного расщепления</dd></dl>
+<p>Основной рекурсивный алгоритм вставки для 2-3 дерева. Обрабатывает:</p><ol type="1">
+<li>Вставку в лист (с расщеплением при переполнении)</li>
+<li>Вставку во внутренний узел (с возможным каскадным расщеплением)</li>
+</ol>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел для обработки </td></tr>
+    <tr><td class="paramname">key</td><td>Ключ для вставки </td></tr>
+    <tr><td class="paramname">promotedKey[out]</td><td>Ссылка для возврата ключа, поднимаемого при расщеплении </td></tr>
+    <tr><td class="paramname">newChild[out]</td><td>Ссылка для возврата нового правого ребенка при расщеплении </td></tr>
+    <tr><td class="paramname">wasSplit[out]</td><td>Ссылка для возврата флага расщепления </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>DBNode* Указатель на левую часть узла после возможного расщепления</dd></dl>
+<p>Алгоритм рекурсивной вставки:</p>
+<p>СЛУЧАЙ 1: ЛИСТ</p><ul>
+<li>Если есть место (keyCount &lt; 2): вставляем ключ с сохранением порядка</li>
+<li>Если переполнение (keyCount == 2): расщепляем узел<ul>
+<li>Сортируем 3 ключа (2 старых + новый)</li>
+<li>Средний ключ поднимается (promotedKey)</li>
+<li>Левая часть остается в node, правая создается как newChild</li>
+</ul>
+</li>
+</ul>
+<p>СЛУЧАЙ 2: ВНУТРЕННИЙ УЗЕЛ</p><ul>
+<li>Находим индекс ребенка для рекурсивной вставки</li>
+<li>Рекурсивно вставляем в ребенка</li>
+<li>Если ребенок расщепился:<ul>
+<li>Если есть место в текущем узле: вставляем promotedKey и newChild</li>
+<li>Если переполнение: расщепляем текущий узел</li>
+</ul>
+</li>
+</ul>
+<dl class="section note"><dt>Заметки</dt><dd>Функция использует assert для проверки корректности указателей </dd>
+<dd>
+Все операции расщепления сохраняют свойства 2-3 дерева </dd></dl>
+
+</div>
+</div>
+<a id="a54ecd46f86743b472187f2bb8f11fba9" name="a54ecd46f86743b472187f2bb8f11fba9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54ecd46f86743b472187f2bb8f11fba9">&#9670;&#160;</a></span>isBinarySearchTree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool TreeBuilders::isBinarySearchTree </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>root</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверка, является ли дерево корректным бинарным деревом поиска </p>
+<p>Проверка, является ли дерево корректным BST.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true Дерево является корректным BST </dd>
+<dd>
+false Дерево нарушает свойства BST</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">root</td><td>Указатель на корень дерева </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true Дерево является корректным BST </dd>
+<dd>
+false Дерево не является корректным BST</dd></dl>
+<p>Проверяет выполнение свойства BST: для каждого узла все ключи в левом поддереве меньше ключа узла, а все ключи в правом поддереве больше. </p>
+
+</div>
+</div>
+<a id="ae5af001988f35d1a88a7ac17fc0342ca" name="ae5af001988f35d1a88a7ac17fc0342ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5af001988f35d1a88a7ac17fc0342ca">&#9670;&#160;</a></span>isBSTRecursive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool TreeBuilders::isBSTRecursive </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>minValue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maxValue</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Рекурсивная проверка свойства BST. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел для проверки </td></tr>
+    <tr><td class="paramname">minValue</td><td>Минимально допустимое значение ключа в поддереве </td></tr>
+    <tr><td class="paramname">maxValue</td><td>Максимально допустимое значение ключа в поддереве </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true Поддерево удовлетворяет свойству BST </dd>
+<dd>
+false Поддерево нарушает свойство BST</dd></dl>
+<p>Используется методом <a class="el" href="#a54ecd46f86743b472187f2bb8f11fba9" title="Проверка, является ли дерево корректным бинарным деревом поиска">isBinarySearchTree()</a> для проверки корректности построения бинарного дерева поиска.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">node</td><td>Текущий узел для проверки </td></tr>
+    <tr><td class="paramname">minValue</td><td>Минимально допустимое значение ключа в поддереве </td></tr>
+    <tr><td class="paramname">maxValue</td><td>Максимально допустимое значение ключа в поддереве </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true Поддерево удовлетворяет свойству BST </dd>
+<dd>
+false Поддерево нарушает свойство BST</dd></dl>
+<dl class="section note"><dt>Заметки</dt><dd>Использует ограничивающие значения для проверки корректности порядка ключей </dd></dl>
+
+</div>
+</div>
+<a id="a09c24c1bd86c00c9b5c2c6ef342aa22e" name="a09c24c1bd86c00c9b5c2c6ef342aa22e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09c24c1bd86c00c9b5c2c6ef342aa22e">&#9670;&#160;</a></span>rotateLeft()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_tree_node.html">TreeNode</a> * TreeBuilders::rotateLeft </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Левый поворот (RR-поворот) для балансировки АВЛ-дерева </p>
+<p>Левый поворот (RR-поворот) для АВЛ-дерева</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Узел, вокруг которого выполняется поворот </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Новый корень поддерева после поворота</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Узел, вокруг которого выполняется поворот </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Новый корень поддерева после поворота</dd></dl>
+<p>Выполняется при перевесе вправо (balance &lt; -1): </p><pre class="fragment">  x                  y
+   \               /   \
+    y     -&gt;      x     z
+     \
+      z
+</pre> 
+</div>
+</div>
+<a id="ade8f432ef888b4d4e4427a2dac05b26a" name="ade8f432ef888b4d4e4427a2dac05b26a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade8f432ef888b4d4e4427a2dac05b26a">&#9670;&#160;</a></span>rotateRight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_tree_node.html">TreeNode</a> * TreeBuilders::rotateRight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tree_node.html">TreeNode</a> *</td>          <td class="paramname"><span class="paramname"><em>y</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Правый поворот (LL-поворот) для балансировки АВЛ-дерева </p>
+<p>Правый поворот (LL-поворот) для АВЛ-дерева</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">y</td><td>Узел, вокруг которого выполняется поворот </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Новый корень поддерева после поворота</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">y</td><td>Узел, вокруг которого выполняется поворот </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>TreeNode* Новый корень поддерева после поворота</dd></dl>
+<p>Выполняется при перевесе влево (balance &gt; 1): </p><pre class="fragment">    y              x
+   /             /   \
+  x     -&gt;      z     y
+ /
+z
+</pre> 
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="tree__builders_8h_source.html">tree_builders.h</a></li>
+<li><a class="el" href="tree__builders_8cpp.html">tree_builders.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_tree_builders.html">TreeBuilders</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
